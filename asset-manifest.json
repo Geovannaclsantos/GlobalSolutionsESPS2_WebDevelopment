@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/GlobalSolutionsESPS2_WebDevelopment/static/css/main.d9a56e94.css",
+    "main.js": "/GlobalSolutionsESPS2_WebDevelopment/static/js/main.3c4a8ae8.js",
+    "index.html": "/GlobalSolutionsESPS2_WebDevelopment/index.html",
+    "main.d9a56e94.css.map": "/GlobalSolutionsESPS2_WebDevelopment/static/css/main.d9a56e94.css.map",
+    "main.3c4a8ae8.js.map": "/GlobalSolutionsESPS2_WebDevelopment/static/js/main.3c4a8ae8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d9a56e94.css",
+    "static/js/main.3c4a8ae8.js"
+  ]
+}
