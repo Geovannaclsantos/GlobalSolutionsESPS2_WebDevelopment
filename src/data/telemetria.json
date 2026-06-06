@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "regiao": "Nova Esperança",
+    "sinal": 82,
+    "latencia": 118,
+    "temperatura": 34,
+    "energia": 76,
+    "status": "Estável",
+    "alerta": null
+  },
+  {
+    "id": 2,
+    "regiao": "Vila Horizonte",
+    "sinal": 58,
+    "latencia": 290,
+    "temperatura": 38,
+    "energia": 68,
+    "status": "Atenção",
+    "alerta": "Latência acima do ideal. Verificar estabilidade do link."
+  },
+  {
+    "id": 3,
+    "regiao": "Sítio Primavera",
+    "sinal": 71,
+    "latencia": 145,
+    "temperatura": 36,
+    "energia": 22,
+    "status": "Crítico",
+    "alerta": "Energia baixa — 22%. Verificar painel solar."
+  }
+]
